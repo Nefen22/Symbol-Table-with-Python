@@ -1,0 +1,5 @@
+BEGIN
+BEGIN
+INSERT a number
+END
+END

@@ -1,0 +1,6 @@
+INSERT x string
+BEGIN
+INSERT y number
+RPRINT
+END
+RPRINT

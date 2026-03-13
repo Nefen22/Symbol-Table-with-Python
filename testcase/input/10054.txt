@@ -1,0 +1,7 @@
+BEGIN
+INSERT a number
+BEGIN
+INSERT a string
+RPRINT
+END
+END

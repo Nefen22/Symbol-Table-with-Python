@@ -1,0 +1,6 @@
+INSERT a number
+BEGIN
+INSERT a string
+LOOKUP a
+END
+LOOKUP a

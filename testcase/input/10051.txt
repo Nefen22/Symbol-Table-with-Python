@@ -1,0 +1,6 @@
+BEGIN
+INSERT a number
+BEGIN
+INSERT b string
+END
+END

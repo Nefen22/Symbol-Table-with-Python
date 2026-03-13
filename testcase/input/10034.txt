@@ -1,0 +1,4 @@
+INSERT x string
+BEGIN
+LOOKUP x
+END

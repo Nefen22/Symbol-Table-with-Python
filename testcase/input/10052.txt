@@ -1,0 +1,6 @@
+INSERT x number
+BEGIN
+BEGIN
+LOOKUP x
+END
+END

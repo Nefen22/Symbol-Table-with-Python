@@ -1,0 +1,4 @@
+BEGIN
+INSERT a number
+END
+ASSIGN a 5
